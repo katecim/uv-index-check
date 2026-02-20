@@ -1,6 +1,8 @@
-# ☀️ UV Index Tracker
+# ☀️ Daily Sunscreen Check
 
-A real-time weather application that fetches the **UV Index** for specific cities and provides sun protection advice based on the current levels. Built with Node.js, Express, and EJS.
+> A real-time weather application that fetches the **UV Index** for specific cities and provides sun protection advice based on the current levels. Built with Node.js, Express, and EJS.
+
+![screenshot](public/images/uv-index-check.png)
 
 ## 🛠️ Tech Stack
 * **Backend:** Node.js, Express.js
