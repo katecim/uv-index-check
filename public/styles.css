@@ -1,0 +1,74 @@
+html {
+    background-image: url("./images/clouds.jpg");
+    background-color: #e8e5e5;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    height: 100vh;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.top-spacer {
+    height: 20vh;
+}
+
+h1 {
+    font-family: "Libre Baskerville", serif;
+    padding-bottom: 30px;
+    color: white;
+}
+
+h2 {
+    color: rgb(14, 55, 101);
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 40px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+p {
+    color:rgb(14, 55, 101)
+}
+
+.index-above {
+    background: rgba(229, 57, 22, 0.5);
+    color: rgb(142, 35, 13);
+}
+
+.index-below {
+    background: rgba(102, 230, 66, 0.5);
+    color: rgb(23, 72, 10);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.form-select {
+    font-size: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    border-color:rgb(33, 91, 158);
+    color: rgb(14, 55, 101);
+    box-shadow: 4px;
+    text-align: center;
+    width: 120px;
+}
+
+.city-name {
+    text-transform: capitalize;
+}
+
+footer {
+    margin-top: auto;
+    color: rgb(33, 91, 158);
+}
